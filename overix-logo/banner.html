@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;width:1584px;height:396px;overflow:hidden;font-family:'Plus Jakarta Sans',sans-serif;background:#f6f3ee;color:#1b1a1f;position:relative}
+.grid{position:absolute;inset:0;background-image:radial-gradient(#d9d3ca 1.4px,transparent 1.4px);background-size:28px 28px;opacity:.55;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 55%);mask-image:linear-gradient(90deg,transparent 0%,#000 55%)}
+.glow{position:absolute;right:-120px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(91,61,245,.16),transparent 65%)}
+.wrap{position:absolute;right:96px;top:0;bottom:0;width:800px;display:flex;flex-direction:column;justify-content:center;gap:20px}
+.mark{display:flex;align-items:center;gap:16px}
+.mark svg{width:56px;height:56px}
+.wordmark{font-size:46px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.wm-i{position:relative}
+.wm-i::after{content:"";position:absolute;left:50%;top:.2em;width:.2em;height:.2em;border-radius:50%;background:#FF7A59;transform:translateX(-50%)}
+h1{margin:0;font-size:40px;line-height:1.1;font-weight:700;letter-spacing:-.025em}
+h1 em{font-style:normal;color:#5b3df5}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.chip{background:#fff;border:1px solid #eeeae4;border-radius:999px;padding:8px 16px;font-size:17px;font-weight:600;color:#45424c}
+.url{margin-left:8px;font-size:18px;font-weight:700;color:#5b3df5}
+.alert{position:absolute;left:330px;top:70px;background:#fff;border:1px solid #eeeae4;border-radius:16px;padding:14px 18px;box-shadow:0 10px 30px rgba(27,26,31,.08);display:flex;gap:12px;align-items:center;width:300px}
+.dot{width:12px;height:12px;border-radius:50%;background:#FF7A59;box-shadow:0 0 0 6px rgba(255,122,89,.18);flex:none}
+.alert b{display:block;font-size:15px}.alert span{font-size:13px;color:#5a5763}
+.ok{top:180px;left:290px}.ok .dot{background:#22a06b;box-shadow:0 0 0 6px rgba(34,160,107,.15)}
+</style></head><body>
+<div class="grid"></div><div class="glow"></div>
+<div class="alert"><div class="dot"></div><div><b>Lead follow-up went quiet</b><span>No runs for 3 h · usually every 20 min</span></div></div>
+<div class="alert ok"><div class="dot"></div><div><b>12 client workflows healthy</b><span>n8n · Make · GHL</span></div></div>
+<div class="wrap">
+  <div class="mark"><svg viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#1B1A1F"/><circle cx="186" cy="196" r="44" fill="#fff"/><circle cx="326" cy="196" r="44" fill="#fff"/><circle cx="186" cy="326" r="44" fill="#fff"/><circle cx="326" cy="326" r="44" fill="#FF7A59"/></svg><span class="wordmark">over<span class="wm-i">&#x131;</span>x</span></div>
+  <h1>Know when a client's automation stops,<br><em>before your client does.</em></h1>
+  <div class="row"><span class="chip">n8n</span><span class="chip">Make</span><span class="chip">Zapier</span><span class="chip">GoHighLevel</span><span class="chip">Vapi</span><span class="url">overix.io</span></div>
+</div>
+</body></html>
